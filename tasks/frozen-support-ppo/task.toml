@@ -18,7 +18,6 @@ build_timeout_sec = 1800
 cpus = 4
 memory_mb = 16384
 gpus = 1
-gpu_types = ["B300"]
 network_mode = "no-network"
 
 [environment.healthcheck]
@@ -37,7 +36,6 @@ build_timeout_sec = 1800
 cpus = 4
 memory_mb = 16384
 gpus = 1
-gpu_types = ["B300"]
 network_mode = "no-network"
 
 [[verifier.collect]]
